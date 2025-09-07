@@ -1,0 +1,23 @@
+{
+  "login-credentials": {
+    "username": "test",
+    "email": "mohammedAli1234@gmail.com",
+    "password": "12345678"
+  },
+  "signup-credentials": {
+    "firstName": "Mohammed",
+    "lastName": "Ali",
+    "age": "23",
+    "birthDateDay": "1",
+    "birthDateMonth": "January",
+    "birthDateYear": "2000",
+    "company": "company",
+    "address1": "address1",
+    "address2": "address2",
+    "country": "United States",
+    "state": "state",
+    "city": "city",
+    "zipCode": "12345",
+    "phoneNumber": "1234567890"
+  }
+}

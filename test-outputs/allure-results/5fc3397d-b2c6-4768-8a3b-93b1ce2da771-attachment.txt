@@ -1,0 +1,62 @@
+[DEBUG] - [2025-08-16 04:05:27] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\ly418\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml"
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.listeners.TestNGListeners] - TestNG execution started.
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.PropertiesUtils] - Loaded properties from file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\src\main\resources\allure.properties
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.PropertiesUtils] - Loaded properties from file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\src\main\resources\environment.properties
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.PropertiesUtils] - Loaded properties from file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\src\main\resources\log4j2.properties
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.PropertiesUtils] - Loaded properties from file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\src\main\resources\web.properties
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.FileUtils] - Deleted file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\allure-results\056238d2-91bf-4ae6-b20b-343f4c426eec-container.json
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.FileUtils] - Deleted file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\allure-results\203cbcd6-d16c-42fc-8682-d68b73a9b15e-result.json
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.FileUtils] - Deleted file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\allure-results\2177cc1e-34b8-419d-9a54-4759053cac8b-attachment.txt
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.FileUtils] - Deleted file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\allure-results\8114518b-bf82-44d5-a7d3-c27b6ccc01a9-container.json
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.FileUtils] - Deleted file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\allure-results\913a8466-3c07-4386-b6d7-5a7cf7ffc1e2-container.json
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.FileUtils] - Deleted file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\allure-results\b6721e62-ba01-48b7-9d25-773f5d219428-attachment
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.FileUtils] - Deleted file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\logs\log_2025-08-16_04-05-02.log
+[ERROR] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.FileUtils] - Failed to delete file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\logs\log_2025-08-16_04-05-27.log
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.utils.FileUtils] - Deleted file: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\screenshots\TC01_Registration_FAILURE.png
+[INFO] - [2025-08-16 04:05:28] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\ly418\AppData\Local\JetBrains\IdeaIC2025.2\temp-testng-customsuite.xml
+
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.listeners.TestNGListeners] - Before invocation of method: setUp
+[INFO] - [2025-08-16 04:05:28] [main] [com.automationexcercise.drivers.DriverManager] - Started DriverManager with browser: chrome
+[INFO] - [2025-08-16 04:05:30] [main] [com.automationexcercise.drivers.DriverManager] - WebDriver instance created for browser: chrome
+[INFO] - [2025-08-16 04:05:30] [main] [com.automationexcercise.listeners.TestNGListeners] - Before invocation of method: TC03_LoginWithCorrectEmailAndPassword
+[INFO] - [2025-08-16 04:05:34] [main] [com.automationexcercise.utils.BrowserActions] - Navigated to URL: https://www.automationexercise.com/
+[INFO] - [2025-08-16 04:05:34] [main] [com.automationexcercise.utils.BrowserActions] - Current URL: https://www.automationexercise.com/
+[INFO] - [2025-08-16 04:05:34] [main] [com.automationexcercise.utils.Waits] - Waiting for element to be clickable: By.xpath: //a[normalize-space()='Signup / Login']
+[INFO] - [2025-08-16 04:05:34] [main] [com.automationexcercise.utils.Scrolling] - Scrolled to the element: By.xpath: //a[normalize-space()='Signup / Login']
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.ElementActions] - Clicked on element: By.xpath: //a[normalize-space()='Signup / Login']
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.Waits] - Waiting for element to be visible: By.cssSelector: div[class='signup-form'] h2
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.Scrolling] - Scrolled to the element: By.cssSelector: div[class='signup-form'] h2
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.ElementActions] - Getting text from element: By.cssSelector: div[class='signup-form'] h2
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.Waits] - Waiting for element to be visible: By.cssSelector: div[class='login-form'] h2
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.Scrolling] - Scrolled to the element: By.cssSelector: div[class='login-form'] h2
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.ElementActions] - Getting text from element: By.cssSelector: div[class='login-form'] h2
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.BrowserActions] - Current URL: https://www.automationexercise.com/login
+[DEBUG] - [2025-08-16 04:05:35] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['login-credentials']['email']
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.Waits] - Waiting for element to be visible: By.cssSelector: [data-qa='login-email']
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.Scrolling] - Scrolled to the element: By.cssSelector: [data-qa='login-email']
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.ElementActions] - Data sent to element: By.cssSelector: [data-qa='login-email'] with value: mohammedAli1234@gmail.com
+[DEBUG] - [2025-08-16 04:05:35] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['login-credentials']['password']
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.Waits] - Waiting for element to be visible: By.cssSelector: [data-qa='login-password']
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.Scrolling] - Scrolled to the element: By.cssSelector: [data-qa='login-password']
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.ElementActions] - Data sent to element: By.cssSelector: [data-qa='login-password'] with value: 12345678
+[INFO] - [2025-08-16 04:05:35] [main] [com.automationexcercise.utils.Waits] - Waiting for element to be clickable: By.cssSelector: [data-qa='login-button']
+[INFO] - [2025-08-16 04:05:36] [main] [com.automationexcercise.utils.Scrolling] - Scrolled to the element: By.cssSelector: [data-qa='login-button']
+[INFO] - [2025-08-16 04:05:40] [main] [com.automationexcercise.utils.ElementActions] - Clicked on element: By.cssSelector: [data-qa='login-button']
+[INFO] - [2025-08-16 04:05:40] [main] [com.automationexcercise.utils.Waits] - Waiting for element to not exist: By.xpath: //p[normalize-space() = 'Your email or password is incorrect!']
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.ElementActions] - Element does not exist: By.xpath: //p[normalize-space() = 'Your email or password is incorrect!']
+[DEBUG] - [2025-08-16 04:05:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['login-credentials']['username']
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.Waits] - Waiting for element to be visible: By.xpath: //li[10]//a[1]
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.Scrolling] - Scrolled to the element: By.xpath: //li[10]//a[1]
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.ElementActions] - Getting text from element: By.xpath: //li[10]//a[1]
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.Waits] - Waiting for element to be clickable: By.xpath: //a[normalize-space()='Delete Account']
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.Scrolling] - Scrolled to the element: By.xpath: //a[normalize-space()='Delete Account']
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.ElementActions] - Clicked on element: By.xpath: //a[normalize-space()='Delete Account']
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.Waits] - Waiting for element to be visible: By.cssSelector: [data-qa='account-deleted'] b
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.Scrolling] - Scrolled to the element: By.cssSelector: [data-qa='account-deleted'] b
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.ElementActions] - Getting text from element: By.cssSelector: [data-qa='account-deleted'] b
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.BrowserActions] - Current URL: https://www.automationexercise.com/delete_account
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.listeners.TestNGListeners] - After invocation of test method: TC03_LoginWithCorrectEmailAndPassword
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.AllureUtils] - Attached screenshot to Allure: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\screenshots\TC03_LoginWithCorrectEmailAndPassword_SUCCESS.png
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.ScreenshotUtils] - Screenshot taken: test-outputs/screenshots/TC03_LoginWithCorrectEmailAndPassword_SUCCESS.png
+[INFO] - [2025-08-16 04:05:41] [main] [com.automationexcercise.utils.FileUtils] - Last file in directory: D:\Programming\Tinkering\AutomationProject_automationexercise.com\test-outputs\logs\log_2025-08-16_04-05-27.log
